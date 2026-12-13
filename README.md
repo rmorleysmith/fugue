@@ -13,6 +13,8 @@ precisely and graded by the evidence behind it. Start with [`Fugue/README.md`](F
 | [fugue-formal](https://github.com/rmorleysmith/fugue-formal) | The Lean 4 / Mathlib formalisation of the parts that hold: 103 audited theorems, no `sorry`. DOI [10.5281/zenodo.23695018](https://doi.org/10.5281/zenodo.23695018). |
 | [fugue-formal-pnt](https://github.com/rmorleysmith/fugue-formal-pnt) | Ingham's theorem: zero-free regions of ζ and the error term in ψ(x). DOI [10.5281/zenodo.23695021](https://doi.org/10.5281/zenodo.23695021). |
 | [palomar-ingham](https://github.com/rmorleysmith/palomar-ingham) | Two entries prepared for the Palomar registry of Lean-verified results. |
+| [morley-smith-formal](https://github.com/rmorleysmith/morley-smith-formal) | Current flagship: 33 Comparator-checked Lean 4 results (Tunnell's criterion, Siegel theta towers, Barner–Weil/Li/Odlyzko–Poitou explicit formulas, Montgomery's hexagonal minimum, modular forms) and Palomar Registry entries. DOI [10.5281/zenodo.24966373](https://doi.org/10.5281/zenodo.24966373). |
+| [morley-smith-workshop](https://github.com/rmorleysmith/morley-smith-workshop) | Active Lean 4 working notebook continuing from this audit (`docs/FRAMEWORK.md`, `docs/ROADMAP.md`). DOI [10.5281/zenodo.24966434](https://doi.org/10.5281/zenodo.24966434). |
 
 ## How AI was used
 
